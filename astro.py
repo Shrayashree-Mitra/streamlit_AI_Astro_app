@@ -80,7 +80,7 @@ at the end write :
 
 if st.button("Generate my Astrology Report"):
     if (name=="") or( place_of_birth==""):
-        st.warning("Please fill all the details")
+        with st.warning("Please fill all the details")
     else:
         st.spinner("Generating your astrology report.........")
         response=client.models.generate_content(
