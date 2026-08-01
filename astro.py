@@ -82,9 +82,9 @@ if st.button("Generate my Astrology Report"):
     if (name=="") or( place_of_birth==""):
         st.warning("Please fill all the details")
     else:
-        with st.spinner("Generating your astrology report.........")
-        response=client.models.generate_content(
+        with st.spinner("Generating your astrology report........."):
+            response=client.models.generate_content(
     model="gemini-3.5-flash",
     contents=prompt
 )
-    st.write(response.text)
+            st.write(response.text)
