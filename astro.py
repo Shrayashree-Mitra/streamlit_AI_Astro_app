@@ -50,7 +50,7 @@ def zodiac(dob):
   
     
 name=st.text_input(" enter your name : ")
-dob=st.date_input(" enter your date of birth with: ")
+dob=st.date_input(" enter your date of birth : ")
 time_of_birth=st.time_input("enter the time of your birth : ")
 AM_PM=st.selectbox("pick one :",["AM","PM"])
 st.write(f"you choose : {AM_PM}")
