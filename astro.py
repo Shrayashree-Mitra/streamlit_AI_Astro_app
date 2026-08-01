@@ -46,7 +46,7 @@ def zodiac(dob):
     else:
         return "Pisces"
 
-sign=zodiac(dob)
+
   
     
 name=st.text_input(" enter your name : ")
@@ -55,6 +55,7 @@ time_of_birth=st.time_input_input("enter the time of your birth : ")
 AM_PM=st.selectbox("pick one :",["AM","PM"])
 st.write(f"you choose : {AM_PM}")
 place_of_birth=st.text_input(" enter your birth city & country :")
+sign=zodiac(dob)
 st.write(f" Your Zodian Sign : {sign}")  
 prompt=f"""you are an expert astrologer. give me a detailed astrology report for the year 2026 for a person whose name is  {name} , whose date of birth,place of birth and time of birth is {dob} ,{place_of_birth},{time_of_birth} respectively. also consider whether that person is born in day or night which is present in {AM_PM}  and give me the reading within 800 words. include the following heading.
 {name} you are born on {dob} in {place_of_birth} at {time_of_birth}. 
