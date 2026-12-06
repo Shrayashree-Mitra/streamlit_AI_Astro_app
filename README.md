@@ -36,23 +36,34 @@ Every report ends with a note that it is AI-generated and for entertainment only
 
 ## Run it locally
 
+**Requirements:** Python 3.9+, Git, and a free Gemini API key from [Google AI Studio](https://aistudio.google.com/).
+
+**1. Clone the repo and install the packages**
+
 ```bash
 git clone https://github.com/Shrayashree-Mitra/streamlit_AI_Astro_app.git
 cd streamlit_AI_Astro_app
 pip install -r requirements.txt
 ```
 
-Create a file `.streamlit/secrets.toml` and add your key:
+**2. Add your API key**
+
+Inside the project folder, create a folder named `.streamlit`, and inside it a file named `secrets.toml` with this line:
 
 ```toml
 GEMINI_API_KEY = "your-api-key-here"
 ```
 
-Then start the app:
+> Keep this file private. Never upload it to GitHub.
+
+**3. Start the app**
 
 ```bash
 streamlit run astro.py
 ```
+
+The app opens in your browser at `http://localhost:8501`.
+
 
 Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/).
 
